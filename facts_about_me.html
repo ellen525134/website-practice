@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Facts About Me</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<nav class="site-nav" aria-label="Main navigation">
+		<a href="index.html">Home</a>
+		<a href="about.html">About</a>
+	</nav>
+
+	<main>
+		<div class="facts-layout">
+			<section class="facts-page" aria-labelledby="facts-title">
+				<h1 id="facts-title">Facts About Me</h1>
+				<dl class="facts-list">
+				<div><dt>Name</dt><dd>Ellen So</dd></div>
+				<div><dt>Age</dt><dd>17</dd></div>
+				<div><dt>Gender</dt><dd>Female</dd></div>
+				<div><dt>Place of birth</dt><dd>Shanghai, Mainland China</dd></div>
+				<div><dt>Current residence</dt><dd>Hong Kong</dd></div>
+				<div><dt>Favorite color</dt><dd>Mint</dd></div>
+				<div><dt>Hobbies</dt><dd>Human geography, music, volleyball</dd></div>
+				<div><dt>Biggest wish at the moment</dt><dd>Pick up Cantonese!</dd></div>
+				<div><dt>Favourite anime</dt><dd>Doraemon</dd></div>
+				<div><dt>Favourite movie</dt><dd>A City of Sadness</dd></div>
+				<div><dt>Favourite food</dt><dd>Sashimi</dd></div>
+				<div><dt>Countries I want to visit</dt><dd>Singapore, Italy, Malta, Albania, Fiji, Madagascar, Malaysia, Vietnam</dd></div>
+				</dl>
+			</section>
+
+			<section class="photo-gallery" aria-label="Photos">
+			<figure class="photo-group photo-single photo-volleyball">
+				<img src="volleyball_friends.jpg" alt="Playing volleyball with friends">
+				<figcaption>volleyball with friends</figcaption>
+			</figure>
+
+			<figure class="photo-group photo-single photo-bund">
+				<img src="The bund.jpg" alt="The Bund in Shanghai">
+				<figcaption>the bund in Shanghai</figcaption>
+			</figure>
+
+			<figure class="photo-group photo-single photo-grew-up">
+				<img src="grew_up_with_it.jpg" alt="Something I grew up with">
+				<figcaption>grew up with it</figcaption>
+			</figure>
+
+			<figure class="photo-group photo-collage photo-sashimi">
+				<div class="collage-images">
+					<img src="sashimi1.jpg" alt="Sashimi dish one">
+					<img src="sashimi2.jpg" alt="Sashimi dish two">
+					<img src="sashimi3.jpg" alt="Sashimi dish three">
+					<img src="sashimi4.jpg" alt="Sashimi dish four">
+				</div>
+				<figcaption>having my favourite food😋</figcaption>
+			</figure>
+
+			<figure class="photo-group photo-collage photo-destinations">
+				<div class="collage-images">
+					<img src="fiji.jpg" alt="Fiji">
+					<img src="fiji2.jpg" alt="Fiji beach">
+					<img src="singapore.jpg" alt="Singapore">
+				</div>
+				<figcaption>Destinations yet to explore</figcaption>
+			</figure>
+			</section>
+		</div>
+	</main>
+
+	<p class="image-help">click images to enlarge them</p>
+
+	<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Expanded photo" hidden>
+		<button class="lightbox-close" type="button" aria-label="Close expanded photo">&times;</button>
+		<img id="lightbox-image" class="lightbox-image" src="" alt="">
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
